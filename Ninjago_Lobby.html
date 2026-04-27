@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ниндзяго_Главное меню</title>
+    <link rel="stylesheet" href="style.css">
+
+<style> p { background-image:
+    url("\\img\\Path_of_the_ninja (1).png");
+    background-size: cover;
+    }
+</style>
+
+</head>
+
+<body>
+
+<style> body { background-image:url("\\img\\06_NINJAGO-AboutPage_Hero-Tall_Desktop_NONENG-Picsart-AiImageEnhancer.png");
+                background-size: cover;} </style>
+
+    <div class="container">
+        <h1>
+            
+            <!-- span с уникальным id нужен как "якорь" для вставки значения из JS -->
+<p style="color: #ffffff; font-weight: bold;">
+  Успешных прохождений: <span id="winCount">0</span>
+</p>
+
+
+            Ниндзяго: Восстание Драконов</h1>
+        <p>Выбери команду ниндзя</p>
+       
+        <div class="choices">
+            <a href="Kai, Nya, Jay.html" class="choice">
+                <img src="img\Кай, Ния, Джей.png" alt="Кай, Ния, Джей">
+                <span>Кай, Ния, Джей</span>
+            </a>
+            <a href="Lloyd, Arin, Euphrasia.html" class="choice">
+                <img src="img\Ллойд, Арин, Евразия.png"
+                    alt="Ллойд, Арин, Евразия">
+                <span>Ллойд, Арин, Евразия</span>
+            </a>
+            <a href="Sora, Frack, Wildfire.html" class="choice">
+                <img src="img\Сора, Фрак, Вайлдфаер.png"
+                    alt="Сора, Фрак, Вайлдфаер">
+                <span>Сора, Фрак, Вайлдфаер</span>
+            </a>
+            
+            <a href="main.html" class="choice">
+                <img src="img\WuPromoHeadshot.png"
+                alt="Назад">
+                <span>Назад</span>
+            </a>
+        
+        </div>
+    </div>
+
+    <!-- Тег audio загружает звуковой файл. 
+     Атрибут loop заставляет музыку играть по кругу. 
+     Атрибут id нужен, чтобы мы могли обращаться к элементу из JavaScript -->
+<audio id="bgMusic" loop>
+  <source
+    src="music/Лего Ниндзяго Восстание Драконов _ МЫ ВОССТАЕМ _ КАВЕР НА РУССКОМ_ WE RISE.mp3"
+    type="audio/mpeg"
+  />
+</audio>
+
+<!-- Кнопка для управления звуком. По умолчанию звук считаем выключенным до действий пользователя -->
+<button id="muteBtn" class="mute-button">🔇 Звук выключен</button>
+
+<!-- Подключаем наш будущий файл с логикой JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>

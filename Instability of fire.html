@@ -1,0 +1,78 @@
+<div class="container"> 
+
+<!-- Контейнер для шкалы здоровья -->
+<div
+  style="width: 100%; background-color: #555; border-radius: 10px; margin-bottom: 20px;"
+>
+  <!-- Сама "живая" полоска. id нужен для управления шириной из JS -->
+  <div
+    id="hpBar"
+    style="width: 100%; height: 20px; background-color: #002137; border-radius: 10px; transition: width 0.3s; text-align: center; color: white; font-size: 14px; font-weight: bold; line-height: 20px;"
+  >
+    100%
+  </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нестабильность огня</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="video-background">
+  <video width="640" height="360" controls autoplay muted loop id="bg-video">
+    <source src="video/Ниндзяго_отрывок_Кай_Джей_Ния(2).mp4" type="video/mp4">
+  </video>
+</div>
+
+<style> body { background-image:url("\\img\\Ninjago_Dragons.png");
+                background-size: cover;} </style>
+
+    <div class="container">
+        <h1>Нестабильность стихий</h1>
+        <p>Вокруг было темно и Кай хочет использовать свою стихию огня, чтобы осветить территорию, но с его стихией что-то не так. Из-за нестабильности его стихии он отлетает, а Джею становится смешно, но он помогает ему встать
+        </p>
+        <div class="choices">
+            <a href="Light a bonfire.html" class="choice">
+                <span>Разжечь костёр</span>
+            </a>
+        </div>
+    </div>
+
+<script>
+  // Получаем текущее количество побед из памяти. Если значения нет, устанавливаем 0
+  // Поскольку localStorage отдает строку, используем parseInt для перевода в число
+  let wins = parseInt(localStorage.getItem("questWins")) || 0;
+
+  // Увеличиваем показатель побед на 1
+  wins += 1;
+
+  // Перезаписываем обновленное число обратно в localStorage
+  localStorage.setItem("questWins", wins);
+</script>
+
+<!-- Тег audio загружает звуковой файл. 
+     Атрибут loop заставляет музыку играть по кругу. 
+     Атрибут id нужен, чтобы мы могли обращаться к элементу из JavaScript -->
+<audio id="bgMusic" loop>
+  <source
+    src="music/Лего Ниндзяго Восстание Драконов _ МЫ ВОССТАЕМ _ КАВЕР НА РУССКОМ_ WE RISE.mp3"
+    type="audio/mpeg"
+  />
+</audio>
+
+<!-- Кнопка для управления звуком. По умолчанию звук считаем выключенным до действий пользователя -->
+<button id="muteBtn" class="mute-button">🔇 Звук выключен</button>
+
+<!-- Подключаем наш будущий файл с логикой JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>

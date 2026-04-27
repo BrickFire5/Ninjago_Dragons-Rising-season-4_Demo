@@ -1,0 +1,45 @@
+<div class="choices">
+  <!-- Ссылка на первый (уже готовый) квест -->
+  <a href="Ninjago_Lobby.html" class="choice">
+    <img
+      src="img\LEGOLAND_Deutschland_Resort_Ninjago_Promo_Ninja_Go!.png"
+      alt=""
+    />
+    <span>Начать</span>
+  </a>
+
+  <!-- Ссылка на начало второго (нового) квеста -->
+  <a href="Description.html" class="choice">
+    <img
+      src="img\Ronin_Icon.png"
+      alt=""
+    />
+    <span>Описание сезонов</span>
+  </a>
+</div>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <style> body { background-image:url("\\img\\Фон.jpeg");
+                background-size: cover;} </style>
+                </body>
+
+                <!-- Тег audio загружает звуковой файл. 
+     Атрибут loop заставляет музыку играть по кругу. 
+     Атрибут id нужен, чтобы мы могли обращаться к элементу из JavaScript -->
+<audio id="bgMusic" loop>
+  <source
+    src="music/Лего Ниндзяго Восстание Драконов _ МЫ ВОССТАЕМ _ КАВЕР НА РУССКОМ_ WE RISE.mp3"
+    type="audio/mpeg"
+  />
+</audio>
+
+<!-- Кнопка для управления звуком. По умолчанию звук считаем выключенным до действий пользователя -->
+<button id="muteBtn" class="mute-button">🔇 Звук выключен</button>
+
+<!-- Подключаем наш будущий файл с логикой JavaScript -->
+<script src="script.js"></script>
+
