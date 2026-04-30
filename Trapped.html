@@ -61,29 +61,9 @@
 <!-- Подключаем наш будущий файл с логикой JavaScript -->
 <script src="script.js"></script>
 
-<!-- <script>
-  const timerText = document.getElementById("timerText");
-  let timeLeft = 10; // Время в секундах
- 
-  // setInterval вызывает указанную функцию каждый 1000 миллисекунд (1 секунду)
-  const countdown = setInterval(() => {
-    timeLeft--; // Уменьшаем время на 1
-    timerText.innerText = timeLeft; // Показываем на экране
- 
-    // Если время вышло
-    if (timeLeft <= 0) {
-      clearInterval(countdown); // Останавливаем работу таймера, чтобы не ушел в минус
-      alert("Время вышло! Дракон испепелил вас.");
-      takeDamage(100); // Смертельный урон из нашей прошлой механики!
-      // или просто window.location.href = 'trap.html';
-    }
-  }, 1000); // 1000 мс = 1 секунда
-</script>
+
 
 </body>
 
 </html>
 
-<p style="color: red; font-size: 24px; font-weight: bold; text-align: center;">
-  Осталось времени: <span id="timerText">5</span> сек!
-</p>
